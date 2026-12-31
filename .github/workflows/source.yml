@@ -1,0 +1,13 @@
+name: Source checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject private game files
+        run: |
+          if git ls-files | grep -Ei '(^|/)(game|gen|work|\.private|sosc_data)/|\.(iso|zip|exe|dll|pkg|bin|sc2|smk|db|elf)$'; then exit 1; fi
+      - run: bash test.sh

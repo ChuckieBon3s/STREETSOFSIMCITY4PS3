@@ -1,0 +1,34 @@
+{
+  "streetsofsimcity/run_lift.py": [
+    "sp00nznet/streetsofsimcity/7038c4867c3af76f1ebfdafb2cfa17c4baeda574/run_lift.py",
+    "d16ab0b02e312ae9656b644d7fd2fc68379a8c5afea48ed864320df2088780b3"
+  ],
+  "streetsofsimcity/tools/catalog.py": [
+    "sp00nznet/streetsofsimcity/7038c4867c3af76f1ebfdafb2cfa17c4baeda574/tools/catalog.py",
+    "f10a0730ca5850cf0cde455d49bfe22a261335391d0177fa6a211fbdb09c1403"
+  ],
+  "pcrecomp/tools/disasm/disasm32.py": [
+    "sp00nznet/pcrecomp/803597d811c407cf41bf3938d88a17a08073e049/tools/disasm/disasm32.py",
+    "459071ab13bdae6ffa2cfdb7698f8725106968c2857170a833d07de3eb5a8b64"
+  ],
+  "pcrecomp/tools/lift/generate.py": [
+    "sp00nznet/pcrecomp/803597d811c407cf41bf3938d88a17a08073e049/tools/lift/generate.py",
+    "ef60d4f17dd89713eba96680a0b137e1099a2bcdf4e2f4e34ae01c5fabd2e553"
+  ],
+  "pcrecomp/tools/lift/lift32.py": [
+    "sp00nznet/pcrecomp/803597d811c407cf41bf3938d88a17a08073e049/tools/lift/lift32.py",
+    "0c434c14a7266fbe612158655ca176bb8d37acc17bab4db2c8528cfe883181ca"
+  ],
+  "pcrecomp/tools/lift/lift32_sse.py": [
+    "sp00nznet/pcrecomp/803597d811c407cf41bf3938d88a17a08073e049/tools/lift/lift32_sse.py",
+    "6e411348d8903094c7a8c808e57663c82525ca3136b4af16c59314133e2cc318"
+  ],
+  "pcrecomp/tools/pe/pe_analyze.py": [
+    "sp00nznet/pcrecomp/803597d811c407cf41bf3938d88a17a08073e049/tools/pe/pe_analyze.py",
+    "5173eccf36309925c7f75385e73f295023baf2dfacb8f040dfbad362a451e8c9"
+  ],
+  "include/recomp_types.h": [
+    "ChuckieBon3s/SIMCOPTER4PS3/0fd07e4b855767d839ca20708d6b5e7d51d949a4/upstream_compat/include/recomp_types.h",
+    "1befc85a0240c4ecb7bf54a71e435bd753e3a9565356472f1167ed2a5c229335"
+  ]
+}
