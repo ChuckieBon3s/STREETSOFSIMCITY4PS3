@@ -34,6 +34,8 @@ Keep the entire `.private` directory private. Never attach generated code, game 
 
 ## What the checks establish
 
+See [measured US disc results](RESULTS.md) for translation counts, the x87 adapter and remaining work.
+
 GitHub Actions runs the synthetic memory probe on Linux and checks tracked paths for common game files. The probe exercises unaligned loads, little-endian byte order and floating-point storage. The local check uses GCC to parse generated C with bounded guest memory enabled. These tests cannot establish correct execution on the PS3.
 
 ## Porting plan

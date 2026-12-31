@@ -13,5 +13,5 @@ if len(units) != stats['files'] + 1 or stats['errors'] or not stats['lifted']:
 for unit in units:
     print(unit.name, flush=True)
     subprocess.run(['gcc', '-std=gnu11', '-fsyntax-only', '-Werror=implicit-function-declaration',
-                    '-DHLE_BOUNDED_MEMORY', '-I', str(root / 'include'), str(unit)], check=True)
+                    '-DHLE_BOUNDED_MEMORY', '-include', str(root.parent / 'streets_x87.h'), '-I', str(root / 'include'), str(unit)], check=True)
 print('Passed', len(units), 'host syntax checks')
